@@ -1,0 +1,351 @@
+text,intent,sentiment
+Where is my order?,Order Tracking,Neutral
+Can you track my order ORD-1001?,Order Tracking,Neutral
+I want to know my order status.,Order Tracking,Neutral
+Has my package shipped yet?,Order Tracking,Neutral
+Could you send me the tracking number for my purchase?,Order Tracking,Neutral
+I placed an order yesterday and want an update.,Order Tracking,Neutral
+Check status of order ORD-1002 please.,Order Tracking,Neutral
+Where is my package right now?,Order Tracking,Neutral
+Can I see the live tracking link for my shipment?,Order Tracking,Neutral
+"My order says processing for two days, any update?",Order Tracking,Neutral
+I'd like to track my recent order.,Order Tracking,Neutral
+Please tell me the current status of ORD-1003.,Order Tracking,Neutral
+Is my order out for delivery today?,Order Tracking,Neutral
+Has the courier picked up my parcel yet?,Order Tracking,Neutral
+Looking for a shipping update on my purchase.,Order Tracking,Neutral
+I haven't received a tracking email for my order.,Order Tracking,Negative
+Why hasn't my order status updated since Monday?,Order Tracking,Negative
+"My tracking link is not showing any movement, frustrating.",Order Tracking,Negative
+Still waiting for any update on order ORD-1004.,Order Tracking,Negative
+"Awesome, can I get the tracking link to watch it arrive?",Order Tracking,Positive
+Thanks! Could you also share my order status?,Order Tracking,Positive
+What stage is my order in right now?,Order Tracking,Neutral
+Track package for my last purchase.,Order Tracking,Neutral
+Let me know if my order has left the warehouse.,Order Tracking,Neutral
+Can you look up order ORD-1005 for me?,Order Tracking,Neutral
+How do I check where my order is?,Order Tracking,Neutral
+Give me the latest scan on my shipment.,Order Tracking,Neutral
+Order tracking info please.,Order Tracking,Neutral
+Did my items ship together or separately?,Order Tracking,Neutral
+Show me my order progress.,Order Tracking,Neutral
+"My order number is ORD-1001, what is its status?",Order Tracking,Neutral
+I just want to verify my order has been dispatched.,Order Tracking,Neutral
+Any news on when my order leaves fulfillment?,Order Tracking,Neutral
+Why is my order still stuck in confirmed status?,Order Tracking,Negative
+Can you check if ORD-1002 is in transit?,Order Tracking,Neutral
+Please trace my order shipment.,Order Tracking,Neutral
+"I lost my tracking page, can you pull it up?",Order Tracking,Neutral
+Is there a tracking ID assigned to my purchase?,Order Tracking,Neutral
+"Hey, checking in on my order status.",Order Tracking,Neutral
+Where is order ORD-1004 at the moment?,Order Tracking,Neutral
+Cancel my purchase,Order Cancellation,Neutral
+I want to cancel my order.,Order Cancellation,Neutral
+Please cancel order ORD-1001 immediately.,Order Cancellation,Neutral
+Can I stop my order before it ships?,Order Cancellation,Neutral
+"I ordered the wrong item, please cancel it.",Order Cancellation,Neutral
+Need to cancel my recent purchase.,Order Cancellation,Neutral
+Cancel order ORD-1003 right away.,Order Cancellation,Neutral
+I changed my mind and don't want the order anymore.,Order Cancellation,Neutral
+How do I cancel an order I just placed?,Order Cancellation,Neutral
+Please void my order before dispatch.,Order Cancellation,Neutral
+"I accidentally ordered twice, cancel the duplicate order.",Order Cancellation,Negative
+"Cancel this order now, I bought the wrong size.",Order Cancellation,Neutral
+Can you halt shipment on order ORD-1002?,Order Cancellation,Neutral
+"I no longer need the product, cancel my order.",Order Cancellation,Neutral
+Stop my purchase from shipping.,Order Cancellation,Neutral
+Is it too late to cancel order ORD-1004?,Order Cancellation,Neutral
+Cancel my subscription order before renewal.,Order Cancellation,Neutral
+"Please remove this order from my account, I want it cancelled.",Order Cancellation,Neutral
+"I made a mistake at checkout, please cancel my order.",Order Cancellation,Negative
+"Cancel order immediately, terrible wait time.",Order Cancellation,Negative
+Can you help me cancel an unshipped item?,Order Cancellation,Neutral
+I'd like to abort my order ORD-1001.,Order Cancellation,Neutral
+Please cancel my pending order.,Order Cancellation,Neutral
+Could you kindly cancel my order? Thanks!,Order Cancellation,Positive
+"I found a better deal elsewhere, cancel my order please.",Order Cancellation,Neutral
+"Don't ship my order, I want to cancel it.",Order Cancellation,Neutral
+How can I cancel one item from my order?,Order Cancellation,Neutral
+Cancel my entire order please.,Order Cancellation,Neutral
+"Take back my order request, I need to cancel.",Order Cancellation,Neutral
+Why isn't the cancel button working on my order?,Order Cancellation,Negative
+Please cancel my order placed an hour ago.,Order Cancellation,Neutral
+"I put the wrong shipping address, cancel so I can reorder.",Order Cancellation,Neutral
+Cancel order ORD-1005.,Order Cancellation,Neutral
+Abort purchase ORD-1002.,Order Cancellation,Neutral
+Can support cancel an order that hasn't left the warehouse?,Order Cancellation,Neutral
+Terminate my open order right now.,Order Cancellation,Neutral
+Please withdraw my order before it is packed.,Order Cancellation,Neutral
+I want to call off my purchase.,Order Cancellation,Neutral
+Cancel my order and confirm by email.,Order Cancellation,Neutral
+Need urgent cancellation for order ORD-1003.,Order Cancellation,Negative
+I want my money back,Refund,Negative
+How do I get a refund?,Refund,Neutral
+Please process a refund for order ORD-1004.,Refund,Neutral
+"I returned the item last week, where is my refund?",Refund,Negative
+Requesting a full refund because the product arrived damaged.,Refund,Negative
+When will my refund hit my bank account?,Refund,Neutral
+"The item is defective, I need a refund.",Refund,Negative
+Can I get reimbursed for my cancelled order?,Refund,Neutral
+"I haven't received my refund yet, this is unacceptable.",Refund,Negative
+How many days does a refund take to process?,Refund,Neutral
+I want to return this product and get my money back.,Refund,Neutral
+Refund my card for order ORD-1002.,Refund,Neutral
+I was sent the wrong product and want a refund.,Refund,Negative
+What is the status of my refund request?,Refund,Neutral
+Please issue a partial refund for the missing part.,Refund,Neutral
+"The quality is awful, give me a full refund.",Refund,Negative
+Do you refund back to the original payment method?,Refund,Neutral
+I'd like store credit or a refund for my return.,Refund,Neutral
+Can I initiate a return and refund online?,Refund,Neutral
+"My refund was approved yesterday, thank you! When does it clear?",Refund,Positive
+"I received a broken charger, I need my money refunded.",Refund,Negative
+Still waiting for my refund after 10 business days.,Refund,Negative
+How do I submit a refund claim?,Refund,Neutral
+Refund request for damaged headphones.,Refund,Negative
+Can you reverse the charge and refund my purchase?,Refund,Neutral
+I got billed for an item I returned.,Refund,Negative
+Is return shipping deducted from my refund?,Refund,Neutral
+Please send my money back for ORD-1003.,Refund,Negative
+Where can I track my refund status?,Refund,Neutral
+I was promised a refund two weeks ago and got nothing.,Refund,Negative
+Could you help me start a refund for my order?,Refund,Neutral
+"The shirt doesn't fit, can I return it for a refund?",Refund,Neutral
+"Appreciate the quick return label, when will the refund post?",Refund,Positive
+I need a refund on the extra shipping fee.,Refund,Neutral
+Reimburse my account for the faulty item.,Refund,Negative
+How long until my refunded amount shows on my statement?,Refund,Neutral
+Give me a refund for this terrible product.,Refund,Negative
+Can I get a cash refund or gift card?,Refund,Neutral
+Please confirm my refund has been issued.,Refund,Neutral
+"My return was delivered to your warehouse, release my refund.",Refund,Neutral
+Tell me about the Nova ANC Headphones.,Product Information,Neutral
+Is the wireless headset compatible with Mac and Windows?,Product Information,Neutral
+What are the dimensions of the Ergonomic Standing Desk?,Product Information,Neutral
+Do you have the CloudStride sneakers in size 10?,Product Information,Neutral
+Does this laptop stand support a 16-inch MacBook?,Product Information,Neutral
+What is the battery life on the Pulse Smartwatch?,Product Information,Neutral
+Is this jacket waterproof?,Product Information,Neutral
+What materials is the backpack made of?,Product Information,Neutral
+Does the product come with a manufacturer warranty?,Product Information,Neutral
+Can you share the technical specifications for SKU-201?,Product Information,Neutral
+Are replacement ear pads included in the box?,Product Information,Neutral
+Is the ceramic coffee mug dishwasher safe?,Product Information,Neutral
+When will the black variant be back in stock?,Product Information,Neutral
+What is the weight capacity of the office chair?,Product Information,Neutral
+Does the keyboard support Bluetooth multi-device pairing?,Product Information,Neutral
+Love your product lineup! Does the smartwatch track sleep?,Product Information,Positive
+Looking for details about your wireless earbuds.,Product Information,Neutral
+What colors are available for the AeroFit Yoga Mat?,Product Information,Neutral
+Is this charger USB-C Power Delivery certified?,Product Information,Neutral
+Compare the Pro headphones with the standard model.,Product Information,Neutral
+How tall is the desk at maximum height?,Product Information,Neutral
+Are the ingredients cruelty-free and vegan?,Product Information,Neutral
+Does the monitor arm fit VESA 100x100?,Product Information,Neutral
+What comes inside the starter kit?,Product Information,Neutral
+"I'm interested in buying the espresso machine, what voltage is it?",Product Information,Neutral
+Is the fabric machine washable?,Product Information,Neutral
+How loud is the air purifier in sleep mode?,Product Information,Neutral
+Can I use this blender for crushing ice?,Product Information,Neutral
+What is the price and availability of the smart lamp?,Product Information,Neutral
+Does the camera support 4K 60fps recording?,Product Information,Neutral
+Tell me more about your best-selling headphones.,Product Information,Neutral
+Are there any known compatibility issues with iOS 18?,Product Information,Neutral
+"The product description isn't clear, what is the screen size?",Product Information,Negative
+Great design! Could you tell me if it has fast charging?,Product Information,Positive
+What is the warranty period on electronics?,Product Information,Neutral
+Is this item currently in stock?,Product Information,Neutral
+How much does the portable projector weigh?,Product Information,Neutral
+Does the smartwatch work without a phone nearby?,Product Information,Neutral
+Give me product details for the mechanical keyboard.,Product Information,Neutral
+What accessories work with the Pulse Smartwatch?,Product Information,Neutral
+My payment failed,Payment Issue,Negative
+My credit card was declined at checkout.,Payment Issue,Negative
+I was charged twice for the same order!,Payment Issue,Negative
+Why isn't my payment going through?,Payment Issue,Negative
+Payment stuck on pending authorization.,Payment Issue,Negative
+My promo code isn't working at payment.,Payment Issue,Negative
+The checkout page froze after I entered my card details.,Payment Issue,Negative
+I see a duplicate charge on my bank statement.,Payment Issue,Negative
+What payment methods do you accept?,Payment Issue,Neutral
+Do you support Apple Pay or PayPal?,Payment Issue,Neutral
+My debit card was debited but the order failed.,Payment Issue,Negative
+I got an error code 402 during payment.,Payment Issue,Negative
+Can I switch my payment method for an existing order?,Payment Issue,Neutral
+Why did my UPI payment fail?,Payment Issue,Negative
+My gift card balance didn't apply to the total.,Payment Issue,Negative
+Can I pay with cash on delivery?,Payment Issue,Neutral
+I need a copy of my payment invoice and receipt.,Payment Issue,Neutral
+"My bank blocked the transaction, how do I retry payment?",Payment Issue,Neutral
+Tax was calculated incorrectly on my bill.,Payment Issue,Negative
+Please fix the billing error on my recent order.,Payment Issue,Negative
+Transaction declined even though I have sufficient funds.,Payment Issue,Negative
+Can I split payment across two cards?,Payment Issue,Neutral
+Why is there an unauthorized charge from your store?,Payment Issue,Negative
+Checkout keeps rejecting my billing zip code.,Payment Issue,Negative
+Do you offer installment or EMI payment options?,Payment Issue,Neutral
+My PayPal payment failed to confirm.,Payment Issue,Negative
+I tried paying three times and got an error each time.,Payment Issue,Negative
+Where can I download my VAT receipt?,Payment Issue,Neutral
+The discount voucher didn't reduce the final charge.,Payment Issue,Negative
+Payment gateway timed out while I was paying.,Payment Issue,Negative
+My card expired and I need to update payment for my order.,Payment Issue,Neutral
+Why was I charged more than the checkout total?,Payment Issue,Negative
+"Help, my money was deducted without an order confirmation!",Payment Issue,Negative
+Is it safe to enter my card on your checkout page?,Payment Issue,Neutral
+"Thanks for the fast checkout, can I get an invoice PDF?",Payment Issue,Positive
+Payment keeps failing on mobile checkout.,Payment Issue,Negative
+How do I retry a failed payment for ORD-1005?,Payment Issue,Neutral
+Billing address mismatch error at checkout.,Payment Issue,Negative
+Why won't my Visa card process?,Payment Issue,Negative
+I need help resolving a payment failure.,Payment Issue,Negative
+When will my product arrive?,Delivery Enquiry,Neutral
+I am very disappointed with the delivery.,Delivery Enquiry,Negative
+My delivery is delayed by three days.,Delivery Enquiry,Negative
+How long does standard shipping take?,Delivery Enquiry,Neutral
+My package says delivered but I never received it!,Delivery Enquiry,Negative
+Can I change my delivery address?,Delivery Enquiry,Neutral
+Do you offer next-day or express delivery?,Delivery Enquiry,Neutral
+The courier missed the delivery window again.,Delivery Enquiry,Negative
+What is the estimated delivery date for ORD-1001?,Delivery Enquiry,Neutral
+My parcel arrived crushed and left in the rain.,Delivery Enquiry,Negative
+Can I schedule delivery for the weekend?,Delivery Enquiry,Neutral
+Do you deliver to PO boxes or international addresses?,Delivery Enquiry,Neutral
+How much does shipping cost for orders under $50?,Delivery Enquiry,Neutral
+The delivery driver didn't ring the doorbell.,Delivery Enquiry,Negative
+Can you hold my package at a local pickup point?,Delivery Enquiry,Neutral
+Why is my delivery taking so long?,Delivery Enquiry,Negative
+"Awesome, will my package arrive before Friday?",Delivery Enquiry,Positive
+"Delivery was super fast last time, when does this one arrive?",Delivery Enquiry,Positive
+"I won't be home tomorrow, can I reschedule delivery?",Delivery Enquiry,Neutral
+The shipping label has the wrong apartment number.,Delivery Enquiry,Negative
+Which courier company handles my delivery?,Delivery Enquiry,Neutral
+Is signature required upon delivery?,Delivery Enquiry,Neutral
+My shipment has been stuck at the local hub for 4 days.,Delivery Enquiry,Negative
+Can I upgrade my shipping to overnight?,Delivery Enquiry,Neutral
+Package was delivered to my neighbor's house by mistake.,Delivery Enquiry,Negative
+Estimated arrival time for order ORD-1002?,Delivery Enquiry,Neutral
+Shipping delay is ruining my gift plans.,Delivery Enquiry,Negative
+Do you offer free shipping for loyalty members?,Delivery Enquiry,Neutral
+How do I add delivery instructions for the driver?,Delivery Enquiry,Neutral
+My package got returned to sender because delivery failed.,Delivery Enquiry,Negative
+When can I expect my parcel to get here?,Delivery Enquiry,Neutral
+Why did the delivery date get pushed back?,Delivery Enquiry,Negative
+Tell me the transit time to New York.,Delivery Enquiry,Neutral
+Is same-day delivery available in my area?,Delivery Enquiry,Neutral
+"Delivery service was awful, package arrived late.",Delivery Enquiry,Negative
+Can someone else sign for my delivery?,Delivery Enquiry,Neutral
+Will my order arrive before the holidays?,Delivery Enquiry,Neutral
+Update my shipping address for ORD-1003.,Delivery Enquiry,Neutral
+My courier tracking says delivery exception.,Delivery Enquiry,Negative
+How soon will my purchase be delivered?,Delivery Enquiry,Neutral
+I forgot my password and cannot log in.,Account Support,Negative
+How do I update my email address on my account?,Account Support,Neutral
+My account is locked after too many login attempts.,Account Support,Negative
+I'm not receiving the two-factor authentication code.,Account Support,Negative
+How do I change my phone number in my profile?,Account Support,Neutral
+Please help me reset my password.,Account Support,Neutral
+I want to delete my customer account.,Account Support,Neutral
+How do I view my saved addresses?,Account Support,Neutral
+"I can't sign in, it says invalid credentials.",Account Support,Negative
+Update my notification preferences please.,Account Support,Neutral
+How do I merge two customer accounts?,Account Support,Neutral
+"Someone else may have accessed my account, help!",Account Support,Negative
+Where do I manage my saved credit cards?,Account Support,Neutral
+Why was my account suspended?,Account Support,Negative
+How can I unsubscribe from marketing emails?,Account Support,Neutral
+I want to create a new business account.,Account Support,Neutral
+My login link expired before I could click it.,Account Support,Negative
+Can I change my account username?,Account Support,Neutral
+How do I check my loyalty points balance?,Account Support,Neutral
+Thank you! How do I enable 2FA on my profile?,Account Support,Positive
+Password reset email isn't arriving in my inbox.,Account Support,Negative
+How do I verify my email address?,Account Support,Neutral
+My profile page gives an error when saving changes.,Account Support,Negative
+Where can I download my personal account data?,Account Support,Neutral
+Can I add a secondary contact to my account?,Account Support,Neutral
+Account sign-in keeps looping back to the login screen.,Account Support,Negative
+How do I redeem my membership rewards?,Account Support,Neutral
+I accidentally signed up with a typo in my email.,Account Support,Negative
+Unlock my user account please.,Account Support,Neutral
+How do I update my billing profile?,Account Support,Neutral
+I need help recovering access to my account.,Account Support,Neutral
+Can I link my Google account for single sign-on?,Account Support,Neutral
+Why did I get logged out automatically?,Account Support,Neutral
+Deactivate my account immediately.,Account Support,Neutral
+My loyalty tier didn't update after my purchase.,Account Support,Negative
+How do I change my account password?,Account Support,Neutral
+"Profile verification failed, what should I do?",Account Support,Negative
+Check my account status please.,Account Support,Neutral
+I need to change my default shipping address in settings.,Account Support,Neutral
+"I love the new dashboard, where do I edit my preferences?",Account Support,Positive
+"Hello, are you available to help?",General Enquiry,Positive
+"Hi there, I have a quick question.",General Enquiry,Neutral
+Thank you for your excellent service!,General Enquiry,Positive
+What are your customer support hours?,General Enquiry,Neutral
+What is your return policy?,General Enquiry,Neutral
+How can I speak to a human support agent?,General Enquiry,Neutral
+Do you have physical retail stores?,General Enquiry,Neutral
+"Thanks a lot, you have been super helpful!",General Enquiry,Positive
+Can you tell me about your company?,General Enquiry,Neutral
+Where are your warehouses located?,General Enquiry,Neutral
+Do you offer student or military discounts?,General Enquiry,Neutral
+How do I leave a product review?,General Enquiry,Neutral
+Great experience shopping with your store!,General Enquiry,Positive
+"I love shopping here, keep up the awesome work!",General Enquiry,Positive
+"Your support team is amazing, thank you!",General Enquiry,Positive
+I'm really unhappy with the overall service.,General Enquiry,Negative
+Worst customer experience I have ever had.,General Enquiry,Negative
+Can I place a bulk corporate order?,General Enquiry,Neutral
+Do you offer gift wrapping?,General Enquiry,Neutral
+How do I contact customer service by phone?,General Enquiry,Neutral
+Good morning! Can you assist me today?,General Enquiry,Positive
+Appreciate your quick help!,General Enquiry,Positive
+What is your privacy policy?,General Enquiry,Neutral
+Do you have an affiliate or referral program?,General Enquiry,Neutral
+"Hey, just saying thanks for resolving my issue earlier!",General Enquiry,Positive
+How do your loyalty rewards work in general?,General Enquiry,Neutral
+"Everything arrived smoothly, five stars!",General Enquiry,Positive
+I'm frustrated with how hard it is to reach support.,General Enquiry,Negative
+Could you explain your warranty policy?,General Enquiry,Neutral
+Can I buy an e-gift card?,General Enquiry,Neutral
+Goodbye and have a wonderful day!,General Enquiry,Positive
+Who should I email for press inquiries?,General Enquiry,Neutral
+Do you match competitor prices?,General Enquiry,Neutral
+Your website is super easy to use!,General Enquiry,Positive
+I'm disappointed with the support response time.,General Enquiry,Negative
+What services can this chatbot help me with?,General Enquiry,Neutral
+"Hi, what can you do?",General Enquiry,Neutral
+Help me out please.,General Enquiry,Neutral
+"You guys are the best, thank you!",General Enquiry,Positive
+Is there a live phone number for support?,General Enquiry,Neutral
+"Thank you so much, that fixed everything!",General Enquiry,Positive
+"Excellent customer care, very satisfied!",General Enquiry,Positive
+This is the best online store I've used.,General Enquiry,Positive
+"Fast delivery and great packaging, love it!",Delivery Enquiry,Positive
+"Wonderful service, my refund came right away!",Refund,Positive
+"So happy with my new headphones, sound quality is phenomenal!",Product Information,Positive
+Super smooth checkout and great support!,Payment Issue,Positive
+Really appreciate how quickly you tracked my order.,Order Tracking,Positive
+Awesome! Thanks for cancelling that so fast.,Order Cancellation,Positive
+"Great, my account is unlocked now, thank you!",Account Support,Positive
+I'm thrilled with how helpful this support chat is.,General Enquiry,Positive
+"Five star experience, thank you very much!",General Enquiry,Positive
+"Perfect, that answered my question completely!",Product Information,Positive
+"Amazing response time, very impressed!",General Enquiry,Positive
+"This is completely unacceptable, I am furious.",General Enquiry,Negative
+"Terrible service, nothing works properly.",General Enquiry,Negative
+I am sick of waiting for my package.,Delivery Enquiry,Negative
+"Worst delivery experience ever, completely ruined.",Delivery Enquiry,Negative
+"Horrible quality, total waste of money.",Refund,Negative
+"Stop ignoring my refund requests, this is ridiculous!",Refund,Negative
+Your checkout system is broken and took my money!,Payment Issue,Negative
+Extremely frustrated with this billing mistake.,Payment Issue,Negative
+I hate that I cannot even log into my account.,Account Support,Negative
+Disappointed that nobody updated my order status.,Order Tracking,Negative
+Please check my order status.,Order Tracking,Neutral
+I need information about shipping rates.,Delivery Enquiry,Neutral
+Can you tell me the return window?,General Enquiry,Neutral
+What is the weight of this item?,Product Information,Neutral
+I would like to update my account email.,Account Support,Neutral
+How do I request a refund?,Refund,Neutral

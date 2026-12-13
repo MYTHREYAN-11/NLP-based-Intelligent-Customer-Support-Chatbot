@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts & caches (keep directory structure, ignore large binaries if desired)
+*.pt
+*.bin
+*.safetensors
+.cache/
+.hf_cache/
+huggingface/
+
+# Logs & OS
+*.log
+*.db
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env

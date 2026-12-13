@@ -1,0 +1,89 @@
+{
+  "backbone": "C:\\Users\\ELCOT\\.antigravity\\nlp-customer-support-chatbot\\.hf_cache\\pretrained\\distilbert-base-uncased-finetuned-sst-2-english",
+  "num_samples": 350,
+  "train_samples": 280,
+  "val_samples": 70,
+  "val_accuracy": 0.9143,
+  "val_macro_f1": 0.9217,
+  "labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "confusion_matrix": [
+    [
+      15,
+      4,
+      0
+    ],
+    [
+      2,
+      41,
+      0
+    ],
+    [
+      0,
+      0,
+      8
+    ]
+  ],
+  "classification_report": {
+    "Negative": {
+      "precision": 0.8823529411764706,
+      "recall": 0.7894736842105263,
+      "f1-score": 0.8333333333333334,
+      "support": 19.0
+    },
+    "Neutral": {
+      "precision": 0.9111111111111111,
+      "recall": 0.9534883720930233,
+      "f1-score": 0.9318181818181818,
+      "support": 43.0
+    },
+    "Positive": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "accuracy": 0.9142857142857143,
+    "macro avg": {
+      "precision": 0.9311546840958606,
+      "recall": 0.9143206854345166,
+      "f1-score": 0.9217171717171717,
+      "support": 70.0
+    },
+    "weighted avg": {
+      "precision": 0.9134640522875817,
+      "recall": 0.9142857142857143,
+      "f1-score": 0.9128787878787878,
+      "support": 70.0
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8843,
+      "val_accuracy": 0.7286,
+      "val_macro_f1": 0.6063
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4707,
+      "val_accuracy": 0.8857,
+      "val_macro_f1": 0.8956
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2242,
+      "val_accuracy": 0.9,
+      "val_macro_f1": 0.9037
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1328,
+      "val_accuracy": 0.9143,
+      "val_macro_f1": 0.9217
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "company": {
+    "name": "NovaCart E-Commerce",
+    "support_email": "support@novacart.example.com",
+    "support_hours": "24/7 AI Assistant | Live Agents Mon-Sun 08:00-22:00 EST",
+    "return_window_days": 30,
+    "free_shipping_threshold": 50.0
+  },
+  "customers": {
+    "alex.morgan@example.com": {
+      "customer_id": "CUST-101",
+      "name": "Alex Morgan",
+      "email": "alex.morgan@example.com",
+      "tier": "NovaPlus Gold",
+      "loyalty_points": 1420,
+      "account_status": "Active",
+      "two_factor_enabled": true
+    },
+    "priya.sharma@example.com": {
+      "customer_id": "CUST-102",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@example.com",
+      "tier": "Standard",
+      "loyalty_points": 380,
+      "account_status": "Locked (Too many failed logins)",
+      "two_factor_enabled": false
+    }
+  },
+  "products": {
+    "SKU-101": {
+      "sku": "SKU-101",
+      "name": "Nova ANC Wireless Headphones",
+      "category": "Audio",
+      "price": 149.99,
+      "in_stock": true,
+      "stock_count": 34,
+      "warranty": "2-Year Manufacturer Warranty",
+      "specs": "Active Noise Cancellation, 40-hour battery life, Bluetooth 5.3, USB-C fast charging (10 min = 5 hrs), compatible with Windows, macOS, iOS, and Android.",
+      "colors": ["Matte Black", "Silver Mist", "Midnight Blue"]
+    },
+    "SKU-102": {
+      "sku": "SKU-102",
+      "name": "Pulse Pro Smartwatch",
+      "category": "Wearables",
+      "price": 199.00,
+      "in_stock": true,
+      "stock_count": 18,
+      "warranty": "1-Year Limited Warranty",
+      "specs": "AMOLED Always-On display, 7-day battery life, 5ATM water resistance, heart-rate & sleep tracking, built-in GPS, iOS & Android compatible.",
+      "colors": ["Obsidian", "Rose Gold"]
+    },
+    "SKU-103": {
+      "sku": "SKU-103",
+      "name": "ErgoRise Standing Desk",
+      "category": "Home Office",
+      "price": 389.00,
+      "in_stock": true,
+      "stock_count": 9,
+      "warranty": "5-Year Frame & Motor Warranty",
+      "specs": "Dimensions: 55\" W x 28\" D, height range 28\" to 47.5\", dual whisper-quiet motors, 220 lb weight capacity, 4 memory presets.",
+      "colors": ["Walnut Top / Black Frame", "Oak Top / White Frame"]
+    },
+    "SKU-104": {
+      "sku": "SKU-104",
+      "name": "CloudStride Running Shoes",
+      "category": "Footwear",
+      "price": 119.50,
+      "in_stock": true,
+      "stock_count": 42,
+      "warranty": "90-Day Wear Guarantee",
+      "specs": "Breathable knit upper, dual-density foam midsole, sizes US 6-13 available, machine-washable removable insole.",
+      "colors": ["Volt White", "Carbon Grey", "Cobalt"]
+    }
+  },
+  "orders": {
+    "ORD-1001": {
+      "order_id": "ORD-1001",
+      "customer_email": "alex.morgan@example.com",
+      "item": "Nova ANC Wireless Headphones",
+      "sku": "SKU-101",
+      "quantity": 1,
+      "total": 149.99,
+      "status": "In Transit",
+      "payment_status": "Paid (Visa **** 4242)",
+      "carrier": "FedEx Express",
+      "tracking_number": "FX-984312094",
+      "estimated_delivery": "Tomorrow by 6:00 PM",
+      "shipping_address": "742 Evergreen Terrace, Austin, TX 78701",
+      "cancellable": false,
+      "refundable": true,
+      "refund_status": "None"
+    },
+    "ORD-1002": {
+      "order_id": "ORD-1002",
+      "customer_email": "alex.morgan@example.com",
+      "item": "Pulse Pro Smartwatch",
+      "sku": "SKU-102",
+      "quantity": 1,
+      "total": 199.00,
+      "status": "Processing",
+      "payment_status": "Paid (Mastercard **** 8819)",
+      "carrier": "UPS Ground",
+      "tracking_number": "Pending Warehouse Dispatch",
+      "estimated_delivery": "3-5 Business Days",
+      "shipping_address": "742 Evergreen Terrace, Austin, TX 78701",
+      "cancellable": true,
+      "refundable": true,
+      "refund_status": "None"
+    },
+    "ORD-1003": {
+      "order_id": "ORD-1003",
+      "customer_email": "priya.sharma@example.com",
+      "item": "ErgoRise Standing Desk",
+      "sku": "SKU-103",
+      "quantity": 1,
+      "total": 389.00,
+      "status": "Delayed - Weather Hold",
+      "payment_status": "Paid (PayPal)",
+      "carrier": "DHL Freight",
+      "tracking_number": "DHL-552019384",
+      "estimated_delivery": "Delayed by 2 business days (New ETA: Friday)",
+      "shipping_address": "210 Market Street, Apt 4B, San Jose, CA 95113",
+      "cancellable": false,
+      "refundable": true,
+      "refund_status": "None"
+    },
+    "ORD-1004": {
+      "order_id": "ORD-1004",
+      "customer_email": "alex.morgan@example.com",
+      "item": "CloudStride Running Shoes",
+      "sku": "SKU-104",
+      "quantity": 1,
+      "total": 119.50,
+      "status": "Delivered",
+      "payment_status": "Paid (Apple Pay)",
+      "carrier": "USPS Priority",
+      "tracking_number": "USPS-9400111899",
+      "estimated_delivery": "Delivered 3 days ago",
+      "shipping_address": "742 Evergreen Terrace, Austin, TX 78701",
+      "cancellable": false,
+      "refundable": true,
+      "refund_status": "None"
+    },
+    "ORD-1005": {
+      "order_id": "ORD-1005",
+      "customer_email": "priya.sharma@example.com",
+      "item": "Nova ANC Wireless Headphones",
+      "sku": "SKU-101",
+      "quantity": 2,
+      "total": 299.98,
+      "status": "Payment Failed",
+      "payment_status": "Declined (Gateway Timeout / Card Verification Needed)",
+      "carrier": "Not Assigned",
+      "tracking_number": "N/A",
+      "estimated_delivery": "Awaiting Payment Confirmation",
+      "shipping_address": "210 Market Street, Apt 4B, San Jose, CA 95113",
+      "cancellable": true,
+      "refundable": false,
+      "refund_status": "None"
+    }
+  }
+}

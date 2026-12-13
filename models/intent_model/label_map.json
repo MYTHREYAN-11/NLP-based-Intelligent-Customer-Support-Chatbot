@@ -1,0 +1,22 @@
+{
+  "id2label": {
+    "0": "Order Tracking",
+    "1": "Order Cancellation",
+    "2": "Refund",
+    "3": "Product Information",
+    "4": "Payment Issue",
+    "5": "Delivery Enquiry",
+    "6": "Account Support",
+    "7": "General Enquiry"
+  },
+  "label2id": {
+    "Order Tracking": 0,
+    "Order Cancellation": 1,
+    "Refund": 2,
+    "Product Information": 3,
+    "Payment Issue": 4,
+    "Delivery Enquiry": 5,
+    "Account Support": 6,
+    "General Enquiry": 7
+  }
+}

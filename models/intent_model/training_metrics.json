@@ -1,0 +1,201 @@
+{
+  "model_name": "C:\\Users\\ELCOT\\.antigravity\\nlp-customer-support-chatbot\\.hf_cache\\pretrained\\distilbert-base-uncased",
+  "num_samples": 350,
+  "train_samples": 280,
+  "val_samples": 70,
+  "val_accuracy": 0.9143,
+  "val_macro_f1": 0.9161,
+  "labels": [
+    "Order Tracking",
+    "Order Cancellation",
+    "Refund",
+    "Product Information",
+    "Payment Issue",
+    "Delivery Enquiry",
+    "Account Support",
+    "General Enquiry"
+  ],
+  "confusion_matrix": [
+    [
+      8,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      9
+    ]
+  ],
+  "classification_report": {
+    "Order Tracking": {
+      "precision": 0.8,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8421052631578947,
+      "support": 9.0
+    },
+    "Order Cancellation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "Refund": {
+      "precision": 0.8181818181818182,
+      "recall": 1.0,
+      "f1-score": 0.9,
+      "support": 9.0
+    },
+    "Product Information": {
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "f1-score": 0.9411764705882353,
+      "support": 8.0
+    },
+    "Payment Issue": {
+      "precision": 1.0,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.875,
+      "support": 9.0
+    },
+    "Delivery Enquiry": {
+      "precision": 0.875,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.8235294117647058,
+      "support": 9.0
+    },
+    "Account Support": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "General Enquiry": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1-score": 0.9473684210526315,
+      "support": 10.0
+    },
+    "accuracy": 0.9142857142857143,
+    "macro avg": {
+      "precision": 0.9227588383838384,
+      "recall": 0.9180555555555556,
+      "f1-score": 0.9161474458204335,
+      "support": 70.0
+    },
+    "weighted avg": {
+      "precision": 0.9221392496392496,
+      "recall": 0.9142857142857143,
+      "f1-score": 0.9138401149933657,
+      "support": 70.0
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.0486,
+      "val_accuracy": 0.5429,
+      "val_macro_f1": 0.5018
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.7074,
+      "val_accuracy": 0.7857,
+      "val_macro_f1": 0.7801
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.1795,
+      "val_accuracy": 0.8429,
+      "val_macro_f1": 0.8435
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7522,
+      "val_accuracy": 0.9,
+      "val_macro_f1": 0.9024
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.4997,
+      "val_accuracy": 0.9143,
+      "val_macro_f1": 0.9161
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.4022,
+      "val_accuracy": 0.9143,
+      "val_macro_f1": 0.9161
+    }
+  ]
+}
